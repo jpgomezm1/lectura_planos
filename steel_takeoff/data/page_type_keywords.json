@@ -1,0 +1,44 @@
+{
+  "FRAMING_PLAN": {
+    "keywords": ["FRAMING PLAN", "FLOOR PLAN", "ROOF PLAN", "LEVEL", "FLOOR FRAMING",
+                  "ROOF FRAMING", "SECOND FLOOR", "THIRD FLOOR", "MEZZANINE",
+                  "2ND FLOOR", "3RD FLOOR", "ELEVATED SLAB"],
+    "weight": 3.0
+  },
+  "GENERAL_NOTES": {
+    "keywords": ["GENERAL NOTES", "STRUCTURAL NOTES", "DESIGN CRITERIA",
+                  "APPLICABLE CODES", "MATERIAL SPECIFICATIONS", "ABBREVIATIONS",
+                  "SYMBOLS", "LEGEND", "TYPICAL DETAILS"],
+    "weight": 2.5
+  },
+  "ELEVATION": {
+    "keywords": ["ELEVATION", "NORTH ELEVATION", "SOUTH ELEVATION",
+                  "EAST ELEVATION", "WEST ELEVATION", "BUILDING ELEVATION",
+                  "STRUCTURAL ELEVATION", "FRAME ELEVATION"],
+    "weight": 2.5
+  },
+  "SECTION_DETAIL": {
+    "keywords": ["SECTION", "DETAIL", "TYP DETAIL", "TYPICAL DETAIL",
+                  "BEAM DETAIL", "COLUMN DETAIL", "MOMENT CONNECTION",
+                  "SHEAR CONNECTION"],
+    "weight": 2.0
+  },
+  "CONNECTION_DETAIL": {
+    "keywords": ["CONNECTION", "BASE PLATE", "ANCHOR BOLT", "SPLICE",
+                  "CLIP ANGLE", "SHEAR TAB", "MOMENT FRAME", "END PLATE",
+                  "WELD DETAIL"],
+    "weight": 2.5
+  },
+  "SCHEDULE": {
+    "keywords": ["SCHEDULE", "COLUMN SCHEDULE", "BEAM SCHEDULE",
+                  "LINTEL SCHEDULE", "MEMBER SCHEDULE", "CONNECTION SCHEDULE",
+                  "JOIST SCHEDULE", "BASE PLATE SCHEDULE"],
+    "weight": 3.0
+  },
+  "BRACE_ELEVATION": {
+    "keywords": ["BRACE", "BRACING", "BRACE ELEVATION", "BRACED FRAME",
+                  "LATERAL BRACING", "X-BRACE", "CHEVRON BRACE",
+                  "VERTICAL BRACING"],
+    "weight": 2.5
+  }
+}

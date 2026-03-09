@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+backend/venv/
+*.egg-info/
+.env
+
+# Claude
+.claude/
+
+# Node
+node_modules/
+.next/
+frontend/node_modules/
+frontend/.next/
+
+# Uploads/Outputs
+backend/uploads/
+backend/outputs/
+
+# OS
+.DS_Store
+Thumbs.db

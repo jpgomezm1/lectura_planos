@@ -1,0 +1,6 @@
+"""Allow running as: python -m steel_takeoff"""
+
+from .main import main
+import sys
+
+sys.exit(main())
